@@ -1,0 +1,46 @@
+div.list {
+    width: 90%;
+    margin: 1% auto;
+}
+
+h1.title-list {
+    margin: 2% auto;
+    text-align: center;
+}
+
+#empleado-table {
+    width: 90%;
+
+    margin: 1% auto;
+    padding: 1% 2%;
+    border-collapse: collapse;
+
+}
+
+tr.table-header {
+
+    background-color: darkcyan;
+
+    th {
+        color: azure;
+        padding: 5px;
+    }
+}
+
+tr.empleado {
+    td {
+        padding: 2px 8px;
+    }
+}
+
+tr.empleado:hover{
+    padding: 6%;
+    margin: 2% auto;
+
+    width: 100%;
+
+    border: 1px solid gray;
+    border-radius: 8px;
+
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.20);
+}

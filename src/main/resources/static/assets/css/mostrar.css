@@ -1,0 +1,26 @@
+div.mostrar{
+    h1.title-mostrar{
+        text-align: center;
+    }
+}
+
+div.search{
+    width: 70%;
+
+    margin: 0 auto;
+}
+
+fieldset.fieldset-empleado {
+    width: 70%;
+
+    margin: 1% auto;
+    padding: 1%;
+
+    legend img {
+        width: 70px;
+        margin: 0 auto;
+
+        border: 1px solid gray;
+        border-radius: 8px;
+    }
+}
